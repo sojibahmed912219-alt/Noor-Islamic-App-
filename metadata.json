@@ -1,0 +1,8 @@
+{
+  "name": "Noor Islamic App",
+  "description": "A premium Islamic companion app with AI-powered Hadith, a smart Tasbih counter, and an Islamic calendar for 2026.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
